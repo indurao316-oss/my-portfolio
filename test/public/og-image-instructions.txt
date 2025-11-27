@@ -1,0 +1,22 @@
+# Social Preview Image
+
+Add a social preview image here: `og-image.png`
+
+Recommended dimensions: 1200x630 pixels
+
+This image will appear when you share your portfolio on:
+- Twitter
+- LinkedIn
+- Facebook
+- Slack
+- Other social platforms
+
+You can create one using:
+- Canva: https://www.canva.com
+- Figma: https://www.figma.com
+- Photoshop or any image editor
+
+Should include:
+- Your name
+- Your title
+- Optional: Your photo or branding

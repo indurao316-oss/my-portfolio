@@ -1,0 +1,66 @@
+[
+  {
+    "company": "Western Union",
+    "location": "USA",
+    "position": "Software Engineer",
+    "startDate": "2024-11",
+    "endDate": "Present",
+    "highlights": [
+      "Led development of a multilingual WordPress platform used across multiple regions with custom theme, reusable blocks & Patterns, and WP REST integrations that reduced new page build time by 45%",
+      "Built secure custom plugins for location search, content approvals, and marketing landing pages with role-based access and nonces, adhering to WordPress coding standards",
+      "Implemented performance budget and optimized Core Web Vitals (LCP, CLS, INP) via server-side rendering, critical CSS, preconnect, image CDN, lazy loading, and JS splitting. Key pages improved from 'needs improvement' to 'good' in PageSpeed",
+      "Delivered Shopify microsite for cross-border promotions using Online Store 2.0 JSON templates, metafields, and app-free solutions to reduce cost and simplify maintenance",
+      "Partnered with SEO and Analytics to ship structured data (JSON-LD), dynamic sitemaps, hreflang, and consent-aware tagging (GTM), improving organic visibility and crawl efficiency",
+      "Built WCAG 2.2 AA compliant components (modal, autocomplete, tabs, carousels) with full keyboard support and screen reader announcements. Authenticated flows passed internal accessibility audits",
+      "Drove Git Flow branch strategy, code reviews, and reusable component library, reducing defects per release and shortening cycle time"
+    ],
+    "technologies": [
+      "PHP 8.2",
+      "WordPress 6.x",
+      "MySQL",
+      "NGINX",
+      "Shopify Liquid",
+      "JavaScript",
+      "React",
+      "SCSS",
+      "GSAP",
+      "Webpack",
+      "Vite",
+      "Git",
+      "Jira",
+      "Figma",
+      "GTM",
+      "Lighthouse"
+    ]
+  },
+  {
+    "company": "Aeccentric AISolutions",
+    "location": "India",
+    "position": "Front-End Web Engineer",
+    "startDate": "2020-01",
+    "endDate": "2023-07",
+    "highlights": [
+      "Built Shopify custom theme from Figma for a D2C product launch with 'sections everywhere', predictive search, and headless-like dynamic components, lifting conversion rate after launch",
+      "Developed a WordPress headless blog consumed by a Next.js front-end using WPGraphQL and custom post types, enabling editorial workflows and caching for sub-second TTFB",
+      "Implemented design system tokens, SCSS architecture (BEM), and storybook-driven UI that reduced CSS size and eliminated style collisions",
+      "Automated image optimization pipeline (sharp, AVIF, WebP) and created animation guidelines with GSAP that kept motion inclusive (prefers-reduced-motion)",
+      "Integrated HubSpot forms and workflows with server-side validation and spam protection (reCAPTCHA v3), while maintaining GDPR and CCPA consent through CMP",
+      "Hardened security with strict sanitization, capability checks, prepared statements, Content Security Policy, and dependency scanning. No high-severity issues in quarterly scans"
+    ],
+    "technologies": [
+      "Shopify Liquid",
+      "WordPress",
+      "PHP 8",
+      "JavaScript ES6",
+      "React",
+      "SCSS",
+      "WPGraphQL",
+      "Next.js",
+      "MySQL",
+      "GitHub Actions",
+      "Figma",
+      "HubSpot",
+      "Unix"
+    ]
+  }
+]

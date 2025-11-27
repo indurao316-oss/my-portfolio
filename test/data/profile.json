@@ -1,0 +1,14 @@
+{
+  "name": "Indu Rao",
+  "title": "Software Engineer",
+  "email": "indurao316@gmail.com",
+  "phone": "+1 980-276-5300",
+  "location": "Illinois, USA",
+  "summary": "Software Engineer with 4 years of hands-on experience building high performance, SEO-friendly, accessible web experiences. Deep expertise in WordPress custom themes and plugins, Shopify custom themes, and modern front-end with React, JavaScript, SCSS, and animation. Strong grasp of semantic HTML5, cross-browser compatibility, responsive design, performance optimization, Git Flow, and design-to-code with Figma. Deliver clean, secure, maintainable code that scales.",
+  "social": {
+    "github": "",
+    "linkedin": "",
+    "twitter": ""
+  },
+  "resumeUrl": "/resume.pdf"
+}

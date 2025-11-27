@@ -1,0 +1,42 @@
+[
+  {
+    "id": "global-compliance-hub",
+    "title": "Global Compliance Knowledge Hub",
+    "description": "A comprehensive WordPress plugin solution for managing regulatory documents across multiple regions with advanced taxonomy, faceted search, and role-based access control.",
+    "longDescription": "Built a custom WordPress plugin to manage a complex document library for compliance teams across global markets. The system features a custom taxonomy for document categorization, advanced search with multiple facets (region, document type, date range), and granular role-based access control. Implemented audit logging for all document access and modifications, with CSV export functionality for compliance reporting.",
+    "image": "/projects/compliance-hub.jpg",
+    "tags": ["WordPress", "PHP", "MySQL", "JavaScript", "REST API", "Security"],
+    "featured": true,
+    "completedDate": "2024-08",
+    "challenges": [
+      "Designing a scalable taxonomy system for 1000+ documents across 20+ regions",
+      "Implementing performant faceted search without third-party plugins",
+      "Creating fine-grained permissions system beyond WordPress defaults"
+    ],
+    "outcomes": [
+      "Improved content discovery by 60%, reducing average search time from 5 minutes to 2 minutes",
+      "Reduced support tickets related to document access by 40%",
+      "Enabled compliance team to generate audit reports in seconds vs. hours"
+    ]
+  },
+  {
+    "id": "cross-border-storefront",
+    "title": "Cross-Border Promo Storefront",
+    "description": "A high-performance Shopify theme built with Online Store 2.0 architecture, featuring dynamic bundles, localized pricing, and app-free functionality for reduced overhead.",
+    "longDescription": "Developed a custom Shopify theme from scratch using Online Store 2.0 JSON templates and metafields for a cross-border promotional campaign. Implemented dynamic product bundles, localized price display with currency conversion, and sophisticated discount logic via cart scripts—all without relying on third-party apps to minimize costs and maintain control.",
+    "image": "/projects/shopify-storefront.jpg",
+    "tags": ["Shopify", "Liquid", "JavaScript", "CSS", "Metafields", "Performance"],
+    "featured": true,
+    "completedDate": "2024-10",
+    "challenges": [
+      "Building complex bundle logic without apps to reduce monthly costs",
+      "Maintaining performance with heavy JavaScript for dynamic pricing",
+      "Ensuring consistent experience across different currency regions"
+    ],
+    "outcomes": [
+      "Achieved 95+ Lighthouse performance score despite dynamic features",
+      "Saved $500/month in app subscription costs vs. traditional approach",
+      "Increased bundle product conversion rate by 28%"
+    ]
+  }
+]

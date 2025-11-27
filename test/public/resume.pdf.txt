@@ -1,0 +1,7 @@
+# Resume Placeholder
+
+Replace this file with your actual resume PDF.
+
+File should be named: `resume.pdf`
+
+This file will be available for download at `/resume.pdf` on your website.

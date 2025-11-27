@@ -1,0 +1,104 @@
+{
+  "categories": [
+    {
+      "name": "Core",
+      "skills": [
+        "WordPress Custom Themes",
+        "WordPress Plugins",
+        "Shopify Theme Dev",
+        "Liquid",
+        "PHP 8",
+        "JavaScript",
+        "TypeScript",
+        "jQuery",
+        "React",
+        "Next.js",
+        "HTML5",
+        "CSS3",
+        "SCSS/Sass",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "name": "UX/UI",
+      "skills": [
+        "Figma",
+        "Semantic HTML",
+        "Responsive Web Design",
+        "Modern Web Animations",
+        "Framer Motion"
+      ]
+    },
+    {
+      "name": "Performance & SEO",
+      "skills": [
+        "Web Performance Optimization",
+        "Core Web Vitals",
+        "Lighthouse",
+        "SEO Best Practices",
+        "Schema.org"
+      ]
+    },
+    {
+      "name": "Accessibility",
+      "skills": [
+        "WCAG 2.2",
+        "WAI-ARIA",
+        "Section 508",
+        "Keyboard Navigation"
+      ]
+    },
+    {
+      "name": "Build & Tooling",
+      "skills": [
+        "Git",
+        "Git Flow",
+        "npm",
+        "Webpack",
+        "Vite",
+        "CI/CD",
+        "GitHub Actions"
+      ]
+    },
+    {
+      "name": "Backend & Databases",
+      "skills": [
+        "Node.js",
+        "REST API",
+        "GraphQL",
+        "WPGraphQL",
+        "MySQL",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "name": "Security",
+      "skills": [
+        "OWASP Basics",
+        "HTTPS/CSP",
+        "Input Validation",
+        "Security Audits"
+      ]
+    },
+    {
+      "name": "Platforms & CMS",
+      "skills": [
+        "AWS",
+        "Azure",
+        "Vercel",
+        "HubSpot",
+        "Webflow"
+      ]
+    },
+    {
+      "name": "Other",
+      "skills": [
+        "C#",
+        "ASP.NET",
+        "Unix CLI",
+        "macOS",
+        "Windows"
+      ]
+    }
+  ]
+}
